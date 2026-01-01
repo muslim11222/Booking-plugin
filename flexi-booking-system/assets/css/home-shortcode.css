@@ -1,0 +1,42 @@
+.home-service-booking-form {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f8f8f8;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+}
+
+.home-service-booking-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.home-service-booking-form input[type="text"],
+.home-service-booking-form input[type="email"],
+.home-service-booking-form input[type="date"],
+.home-service-booking-form input[type="time"],
+.home-service-booking-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.home-service-booking-form input[type="submit"] {
+    background-color: #0073aa;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.home-service-booking-form input[type="submit"]:hover {
+    background-color: #005177;
+}
